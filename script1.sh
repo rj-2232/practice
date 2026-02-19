@@ -3,8 +3,5 @@ echo "We are from batch-25 and learning git/gihub"
 echo "Welcome to ygminds"
 echo "batch"
 echo "hello"
-echo "Welcome to ygminds"
-echo "batch"
-echo "hello"
 
 
